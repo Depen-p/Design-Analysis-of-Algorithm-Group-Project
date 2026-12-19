@@ -2,7 +2,7 @@
 #include <vector>
 #include <string>
 #include <random>
-#include <task.h>
+#include "header.h"
 
 mt19937 gen; //Seeded inside generate_task
 int rnd(int lo, int hi) { //Function to make it easier to generate multiple numbers when generating the tasks

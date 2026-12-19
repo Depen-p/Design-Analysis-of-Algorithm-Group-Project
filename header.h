@@ -15,3 +15,8 @@ struct Task {
 };
 
 vector<Task> generate_task(int n, int time_limit, unsigned int set_seed);
+void quicksort();
+void greedy();
+void dynamic_programming();
+void backtracking();
+void branch_and_bound();
