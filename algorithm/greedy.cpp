@@ -2,6 +2,8 @@
 #include <chrono>
 #include "../header.h"
 
+void quick_sort(vector<Task> &arr, int low, int high); //Defined in quicksort.cpp
+
 //Greedy rule: take the mandatory task first, then the best importance/time ratio that still fits
 vector<Task> greedy_select(const vector<Task> &tasks, int time_limit) {
     vector<Task> plan, rest;
