@@ -15,8 +15,8 @@ struct Task {
 };
 
 vector<Task> generate_task(int n, int time_limit, unsigned int set_seed);
-void quicksort();
-void greedy();
-void dynamic_programming();
-void backtracking();
-void branch_and_bound();
+void quicksort(const vector<Task> &tasks);
+void greedy(const vector<Task> &tasks, int time_limit);
+void dynamic_programming(const vector<Task> &tasks, int time_limit);
+void backtracking(const vector<Task> &tasks, int time_limit);
+void branch_and_bound(const vector<Task> &tasks, int time_limit);
