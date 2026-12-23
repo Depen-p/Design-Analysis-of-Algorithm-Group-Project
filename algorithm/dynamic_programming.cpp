@@ -100,6 +100,4 @@ auto start = chrono::high_resolution_clock::now(); // start timer
     cout << "Total importance: " << total_importance << "\n";
     cout << "Table cells computed: " << optional_task * available_hours << "\n";
     cout << "Execution time: " << execution_time << " microseconds\n";
-
-    // record_result("Dynamic Programming", selected_ids, execution_time); // in compare.cpp
 }
